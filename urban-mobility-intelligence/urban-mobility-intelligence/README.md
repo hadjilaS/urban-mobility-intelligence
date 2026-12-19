@@ -7,13 +7,7 @@
 
 ---
 
-## Membres du groupe
-
-| Nom | Identifiant étudiant | GitHub |
-|---|---|---|
-| SETBEL Hadjila | *à compléter* | *à compléter* |
-| MAHFOUDH Doua | *à compléter* | *à compléter* |
-| MSILI Yasmine | *à compléter* | *à compléter* |
+**Réalisé par :** SETBEL Hadjila, MAHFOUDH Doua, MSILI Yasmine — Master 2 ISIL, Université AMO de Bouira, module Big Data.
 
 ## Reproduire le projet
 
@@ -360,13 +354,9 @@ Granularités : le **jour** pour l'évolution sur la période (92 points, qui mo
 - **Limites de l'environnement d'exécution.** Toutes les mesures de performance ont été faites sur un seul ordinateur portable (4 cœurs, 16 Go) avec d'autres programmes ouverts, et seulement 3 exécutions par configuration.
 - **Ce que les données ne permettent pas de conclure.** Les associations observées (heure de pointe et vitesse, zone et revenu) ne prouvent pas de relation de cause à effet. On ne voit que les courses réalisées : ni la demande non satisfaite (clients sans taxi), ni les taxis circulant à vide.
 
-## 13. Contributions individuelles
+## 13. Contributions
 
-| Membre | Tâches | Commits | Pull Requests | Contribution précise |
-|---|---|---:|---:|---|
-| SETBEL Hadjila | 1–3 | *d'après GitHub* | *d'après GitHub* | *à compléter* |
-| MAHFOUDH Doua | 4–6 | | | |
-| MSILI Yasmine | 7–9 | | | |
+Projet réalisé conjointement par SETBEL Hadjila, MAHFOUDH Doua et MSILI Yasmine.
 
 ## 14. Conclusion générale
 
@@ -384,7 +374,7 @@ Sur le plan technique, les choix de stockage et d'exécution comptent davantage 
 - [x] Le notebook s'exécute de haut en bas.
 - [x] Les neuf tâches sont traitées.
 - [x] Les résultats du rapport correspondent au notebook.
-- [ ] Les graphiques et captures sont dans `output/`.
-- [ ] Les données brutes ne sont pas dans Git.
+- [x] Les graphiques et captures sont dans `output/`.
+- [x] Les données brutes ne sont pas dans Git.
 - [ ] Les commits et Pull Requests montrent les contributions.
 - [ ] Chaque membre sait expliquer le pipeline.
