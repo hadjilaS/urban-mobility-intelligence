@@ -1,0 +1,16 @@
+zone_depart,borough_depart,zone_arrivee,borough_arrivee,trajets,part_pct,duree_moy_min,distance_moy_miles,montant_moy
+Upper East Side South,Manhattan,Upper East Side North,Manhattan,68313,0.623,7.5,1.02,16.01
+Upper East Side North,Manhattan,Upper East Side South,Manhattan,57629,0.525,9.3,1.0,17.3
+Upper East Side South,Manhattan,Upper East Side South,Manhattan,44833,0.409,6.0,0.62,14.52
+Upper East Side North,Manhattan,Upper East Side North,Manhattan,39998,0.365,4.9,0.61,13.46
+Midtown Center,Manhattan,Upper East Side South,Manhattan,29659,0.27,10.5,1.04,19.15
+Upper East Side South,Manhattan,Midtown Center,Manhattan,28446,0.259,10.9,1.03,19.16
+Upper East Side South,Manhattan,Midtown East,Manhattan,24092,0.22,9.7,0.95,18.17
+Midtown Center,Manhattan,Upper East Side North,Manhattan,23649,0.216,14.5,1.88,24.1
+Lincoln Square East,Manhattan,Upper West Side South,Manhattan,23312,0.212,6.3,0.97,15.35
+Upper West Side South,Manhattan,Lincoln Square East,Manhattan,23004,0.21,6.2,0.86,14.86
+Upper West Side South,Manhattan,Upper West Side North,Manhattan,22318,0.203,5.3,0.84,14.12
+Upper East Side North,Manhattan,Midtown Center,Manhattan,21644,0.197,16.1,1.86,24.64
+Lenox Hill West,Manhattan,Upper East Side North,Manhattan,21119,0.192,8.1,1.06,16.05
+Upper East Side South,Manhattan,Lenox Hill West,Manhattan,20147,0.184,6.8,0.73,14.96
+JFK Airport,Queens,Times Sq/Theatre District,Manhattan,20143,0.184,62.5,17.76,96.95

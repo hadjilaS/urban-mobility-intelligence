@@ -1,0 +1,21 @@
+tpep_pickup_datetime,zone_depart,zone_arrivee,trip_distance,duree_min,RatecodeID,payment_type,fare_amount,tolls_amount,tip_amount,total_amount
+2026-09-27 23:05:01,Corona,Williamsburg (South Side),0.21,0.7,5.0,2,990.0,0.0,0.0,991.0
+2026-08-30 20:35:30,Red Hook,Bloomfield/Emerson Hill,15.26,21.1,5.0,2,950.0,14.92,0.0,965.92
+2026-10-08 00:15:05,Briarwood/Jamaica Hills,Outside of NYC,7.36,20.4,5.0,2,934.55,0.0,0.0,935.55
+2026-08-02 13:49:15,Midtown North,Midtown North,0.01,0.1,5.0,2,800.0,0.0,0.0,804.25
+2026-08-08 18:34:08,Glen Oaks,Glen Oaks,0.32,2.1,5.0,2,800.0,0.0,0.0,801.0
+2026-08-11 15:51:47,East Chelsea,Outside of NYC,2.75,204.2,,0,778.28,14.79,0.0,794.82
+2026-09-23 00:16:45,Outside of NYC,Outside of NYC,0.01,5.9,5.0,2,759.0,0.0,0.0,760.0
+2026-08-14 14:47:05,Outside of NYC,Outside of NYC,0.01,0.2,5.0,2,725.0,0.0,0.0,726.0
+2026-09-19 04:53:17,Lower East Side,East Village,0.12,1.7,,0,720.0,0.0,0.0,724.75
+2026-08-03 02:26:30,JFK Airport,Outside of NYC,13.4,53.6,5.0,2,700.0,7.46,0.0,710.46
+2026-10-04 09:55:04,JFK Airport,Bath Beach,17.64,23.3,5.0,4,700.0,0.0,0.0,703.0
+2026-09-30 22:28:52,JFK Airport,Outside of NYC,97.84,130.3,4.0,2,591.0,99.71,0.0,694.71
+2026-10-11 13:00:01,Little Italy/NoLiTa,East Village,1.02,11.9,,0,680.34,0.0,0.0,685.09
+2026-09-13 11:36:57,East Village,Financial District South,3.46,13.2,,0,672.43,0.0,0.0,677.18
+2026-08-16 16:09:54,JFK Airport,Outside of NYC,97.76,140.8,4.0,2,670.8,0.0,0.0,674.3
+2026-08-04 07:22:40,Times Sq/Theatre District,Outside of NYC,91.13,103.8,4.0,2,630.9,39.18,0.0,671.83
+2026-08-21 18:27:22,JFK Airport,Outside of NYC,97.26,122.4,4.0,2,661.7,0.0,0.0,667.7
+2026-10-23 00:01:35,East Elmhurst,Outside of NYC,95.07,117.1,4.0,2,635.8,22.25,0.0,667.55
+2026-09-25 08:26:18,JFK Airport,Outside of NYC,97.9,150.9,4.0,3,648.4,7.46,0.0,659.36
+2026-09-12 23:06:58,East Chelsea,Washington Heights North,8.6,24.8,,0,653.14,0.0,0.0,657.89

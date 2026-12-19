@@ -1,0 +1,11 @@
+,lignes_concernees,motif_retenu,pct_du_total
+R0 valeur clé manquante,0,0,0.0
+R1 date hors période,47,47,0.0
+R2 durée <= 0,145188,145187,1.254
+R3 durée > 6 h,1991,1984,0.017
+R4 distance <= 0,420075,414638,3.581
+R5 distance > 100 miles,433,431,0.004
+R6 vitesse > 80 mph,3497,3325,0.029
+R7 montant négatif,45670,40504,0.35
+R8 total > 1000 $,21,0,0.0
+R9 zone absente/invalide,0,0,0.0

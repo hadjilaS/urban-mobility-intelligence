@@ -1,0 +1,4 @@
+variable,Q1,Q3,IQR,borne_haute,atypiques,part_atypiques_%,part_aeroport_parmi_atypiques_%
+trip_distance,1.15,4.34,3.19,9.12,1051952,9.59,64.9
+trip_duration_min,9.32,23.65,14.33,45.15,488565,4.45,66.6
+total_amount,18.06,36.23,18.17,63.48,943342,8.6,72.6

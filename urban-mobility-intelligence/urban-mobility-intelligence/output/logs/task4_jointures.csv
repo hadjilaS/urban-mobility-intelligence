@@ -1,0 +1,7 @@
+Jointure,Type,Lignes en entrée,Lignes en sortie,Non-appariées
+trajets ⋈ zones (départ),inner,10972731,10972731,0
+trajets ⟕ zones (départ puis arrivée),left,10972731,10972731,0
+trajets ▷ zones (départ),left_anti,10972731,0,0
+trajets ▷ zones (arrivée),left_anti,10972731,0,0
+zones ⋉ trajets (départs),left_semi,265,262,3
+zones ▷ trajets (départs),left_anti,265,3,3

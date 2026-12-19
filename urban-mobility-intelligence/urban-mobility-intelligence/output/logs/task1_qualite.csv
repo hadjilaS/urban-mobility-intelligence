@@ -1,0 +1,10 @@
+Contrôle,Résultat
+Lignes avant nettoyage,"11,578,854"
+Doublons exacts détectés (supprimés),7
+Doublons sur la clé métier (signalés),"369,274 lignes en trop (369,274 groupes)"
+Valeurs nulles principales,request_source : 70.33 %; passenger_count : 29.68 %; RatecodeID : 29.68 %; store_and_fwd_flag : 29.68 %; congestion_surcharge : 29.68 %
+Valeurs incohérentes détectées,"R1 date hors période : 47; R2 durée <= 0 : 145,188; R3 durée > 6 h : 1,991; R4 distance <= 0 : 420,075; R5 distance > 100 miles : 433; R6 vitesse > 80 mph : 3,497; R7 montant négatif : 45,670; R8 total > 1000 $ : 21"
+Règles de nettoyage appliquées,R0 à R9 (voir 1.8)
+Lignes exclues par les règles,"606,116 (5.23 %)"
+Lignes après nettoyage,"10,972,731"
+Part totale retirée,5.23 %

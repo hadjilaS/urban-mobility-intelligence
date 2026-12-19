@@ -1,0 +1,173 @@
+===== Jointure classique (Sort-Merge Join) =====
+== Physical Plan ==
+* HashAggregate (15)
++- Exchange (14)
+   +- * HashAggregate (13)
+      +- * Project (12)
+         +- * SortMergeJoin Inner (11)
+            :- * Sort (6)
+            :  +- Exchange (5)
+            :     +- * Project (4)
+            :        +- * Filter (3)
+            :           +- * ColumnarToRow (2)
+            :              +- Scan parquet  (1)
+            +- * Sort (10)
+               +- Exchange (9)
+                  +- * Filter (8)
+                     +- Scan csv  (7)
+
+
+(1) Scan parquet 
+Output [3]: [PULocationID#9635, total_amount#9644, pickup_month#9655]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/bigdata/urban-mobility-group-4/data/processed/trips_clean]
+PushedFilters: [IsNotNull(PULocationID)]
+ReadSchema: struct<PULocationID:int,total_amount:double>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [3]: [PULocationID#9635, total_amount#9644, pickup_month#9655]
+
+(3) Filter [codegen id : 1]
+Input [3]: [PULocationID#9635, total_amount#9644, pickup_month#9655]
+Condition : isnotnull(PULocationID#9635)
+
+(4) Project [codegen id : 1]
+Output [2]: [PULocationID#9635, total_amount#9644]
+Input [3]: [PULocationID#9635, total_amount#9644, pickup_month#9655]
+
+(5) Exchange
+Input [2]: [PULocationID#9635, total_amount#9644]
+Arguments: hashpartitioning(PULocationID#9635, 16), ENSURE_REQUIREMENTS, [plan_id=9649]
+
+(6) Sort [codegen id : 2]
+Input [2]: [PULocationID#9635, total_amount#9644]
+Arguments: [PULocationID#9635 ASC NULLS FIRST], false, 0
+
+(7) Scan csv 
+Output [2]: [LocationID#9620, Borough#9621]
+Batched: false
+Location: InMemoryFileIndex [file:/C:/bigdata/urban-mobility-group-4/data/raw/taxi_zone_lookup.csv]
+PushedFilters: [IsNotNull(LocationID)]
+ReadSchema: struct<LocationID:int,Borough:string>
+
+(8) Filter [codegen id : 3]
+Input [2]: [LocationID#9620, Borough#9621]
+Condition : isnotnull(LocationID#9620)
+
+(9) Exchange
+Input [2]: [LocationID#9620, Borough#9621]
+Arguments: hashpartitioning(LocationID#9620, 16), ENSURE_REQUIREMENTS, [plan_id=9657]
+
+(10) Sort [codegen id : 4]
+Input [2]: [LocationID#9620, Borough#9621]
+Arguments: [LocationID#9620 ASC NULLS FIRST], false, 0
+
+(11) SortMergeJoin [codegen id : 5]
+Left keys [1]: [PULocationID#9635]
+Right keys [1]: [LocationID#9620]
+Join type: Inner
+Join condition: None
+
+(12) Project [codegen id : 5]
+Output [2]: [total_amount#9644, Borough#9621]
+Input [4]: [PULocationID#9635, total_amount#9644, LocationID#9620, Borough#9621]
+
+(13) HashAggregate [codegen id : 5]
+Input [2]: [total_amount#9644, Borough#9621]
+Keys [1]: [Borough#9621]
+Functions [2]: [partial_count(1), partial_sum(total_amount#9644)]
+Aggregate Attributes [2]: [count#9713L, sum#9714]
+Results [3]: [Borough#9621, count#9715L, sum#9716]
+
+(14) Exchange
+Input [3]: [Borough#9621, count#9715L, sum#9716]
+Arguments: hashpartitioning(Borough#9621, 16), ENSURE_REQUIREMENTS, [plan_id=9666]
+
+(15) HashAggregate [codegen id : 6]
+Input [3]: [Borough#9621, count#9715L, sum#9716]
+Keys [1]: [Borough#9621]
+Functions [2]: [count(1), sum(total_amount#9644)]
+Aggregate Attributes [2]: [count(1)#9706L, sum(total_amount#9644)#9708]
+Results [3]: [Borough#9621, count(1)#9706L AS trajets#9707L, sum(total_amount#9644)#9708 AS revenu#9709]
+
+
+
+===== Broadcast Join =====
+== Physical Plan ==
+* HashAggregate (12)
++- Exchange (11)
+   +- * HashAggregate (10)
+      +- * Project (9)
+         +- * BroadcastHashJoin Inner BuildRight (8)
+            :- * Project (4)
+            :  +- * Filter (3)
+            :     +- * ColumnarToRow (2)
+            :        +- Scan parquet  (1)
+            +- BroadcastExchange (7)
+               +- * Filter (6)
+                  +- Scan csv  (5)
+
+
+(1) Scan parquet 
+Output [3]: [PULocationID#10087, total_amount#10096, pickup_month#10107]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/bigdata/urban-mobility-group-4/data/processed/trips_clean]
+PushedFilters: [IsNotNull(PULocationID)]
+ReadSchema: struct<PULocationID:int,total_amount:double>
+
+(2) ColumnarToRow [codegen id : 2]
+Input [3]: [PULocationID#10087, total_amount#10096, pickup_month#10107]
+
+(3) Filter [codegen id : 2]
+Input [3]: [PULocationID#10087, total_amount#10096, pickup_month#10107]
+Condition : isnotnull(PULocationID#10087)
+
+(4) Project [codegen id : 2]
+Output [2]: [PULocationID#10087, total_amount#10096]
+Input [3]: [PULocationID#10087, total_amount#10096, pickup_month#10107]
+
+(5) Scan csv 
+Output [2]: [LocationID#9620, Borough#9621]
+Batched: false
+Location: InMemoryFileIndex [file:/C:/bigdata/urban-mobility-group-4/data/raw/taxi_zone_lookup.csv]
+PushedFilters: [IsNotNull(LocationID)]
+ReadSchema: struct<LocationID:int,Borough:string>
+
+(6) Filter [codegen id : 1]
+Input [2]: [LocationID#9620, Borough#9621]
+Condition : isnotnull(LocationID#9620)
+
+(7) BroadcastExchange
+Input [2]: [LocationID#9620, Borough#9621]
+Arguments: HashedRelationBroadcastMode(List(cast(input[0, int, false] as bigint)),false), [plan_id=10230]
+
+(8) BroadcastHashJoin [codegen id : 2]
+Left keys [1]: [PULocationID#10087]
+Right keys [1]: [LocationID#9620]
+Join type: Inner
+Join condition: None
+
+(9) Project [codegen id : 2]
+Output [2]: [total_amount#10096, Borough#9621]
+Input [4]: [PULocationID#10087, total_amount#10096, LocationID#9620, Borough#9621]
+
+(10) HashAggregate [codegen id : 2]
+Input [2]: [total_amount#10096, Borough#9621]
+Keys [1]: [Borough#9621]
+Functions [2]: [partial_count(1), partial_sum(total_amount#10096)]
+Aggregate Attributes [2]: [count#10164L, sum#10165]
+Results [3]: [Borough#9621, count#10166L, sum#10167]
+
+(11) Exchange
+Input [3]: [Borough#9621, count#10166L, sum#10167]
+Arguments: hashpartitioning(Borough#9621, 16), ENSURE_REQUIREMENTS, [plan_id=10236]
+
+(12) HashAggregate [codegen id : 3]
+Input [3]: [Borough#9621, count#10166L, sum#10167]
+Keys [1]: [Borough#9621]
+Functions [2]: [count(1), sum(total_amount#10096)]
+Aggregate Attributes [2]: [count(1)#10157L, sum(total_amount#10096)#10159]
+Results [3]: [Borough#9621, count(1)#10157L AS trajets#10158L, sum(total_amount#10096)#10159 AS revenu#10160]
+
+
+

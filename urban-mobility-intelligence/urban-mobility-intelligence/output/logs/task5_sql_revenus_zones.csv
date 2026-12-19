@@ -1,0 +1,16 @@
+Zone,Borough,trajets,revenu,part_trajets_pct,part_revenu_pct,revenu_par_trajet,indice_valeur
+JFK Airport,Queens,439207,35413984.0,4.0,10.23,80.63,2.56
+LaGuardia Airport,Queens,295691,21068322.0,2.69,6.09,71.25,2.26
+Midtown Center,Manhattan,433939,12227668.0,3.95,3.53,28.18,0.89
+Upper East Side South,Manhattan,482057,10935809.0,4.39,3.16,22.69,0.72
+Upper East Side North,Manhattan,419791,9853538.0,3.83,2.85,23.47,0.74
+Penn Station/Madison Sq West,Manhattan,342961,9589336.0,3.13,2.77,27.96,0.89
+Times Sq/Theatre District,Manhattan,303242,9541552.0,2.76,2.76,31.47,1.0
+Midtown East,Manhattan,324275,8742612.0,2.96,2.53,26.96,0.85
+East Chelsea,Manhattan,293477,8698500.0,2.67,2.51,29.64,0.94
+East Village,Manhattan,307022,8412290.0,2.8,2.43,27.4,0.87
+Lincoln Square East,Manhattan,317336,7857320.0,2.89,2.27,24.76,0.78
+Murray Hill,Manhattan,284130,7675414.0,2.59,2.22,27.01,0.86
+Union Sq,Manhattan,284603,7622561.0,2.59,2.2,26.78,0.85
+Midtown North,Manhattan,266090,7403688.0,2.43,2.14,27.82,0.88
+Clinton East,Manhattan,255637,7163172.0,2.33,2.07,28.02,0.89

@@ -1,0 +1,11 @@
+corridor,zone_a,zone_b,Pointe_trajets,Pointe_duree,Pointe_vitesse,Creuse semaine_trajets,Creuse semaine_duree,Creuse semaine_vitesse,ecart_duree_%,ecart_vitesse_%
+Upper East Side North ↔ Upper East Side South,236,237,44401,8.0,8.4,57961,9.3,7.5,-13.9,12.4
+Midtown Center ↔ Upper East Side South,161,237,21398,10.8,6.5,26977,11.5,6.2,-6.4,5.1
+Lincoln Square East ↔ Upper West Side South,142,239,14033,6.3,9.1,18880,6.4,9.2,-1.4,-0.9
+Midtown Center ↔ Upper East Side North,161,236,18637,14.9,8.5,19813,16.7,8.0,-10.7,5.7
+Midtown East ↔ Upper East Side South,162,237,16089,9.6,6.9,19998,10.2,6.6,-6.0,5.2
+Upper West Side North ↔ Upper West Side South,238,239,13654,5.3,9.9,17109,5.5,9.6,-3.6,2.7
+Lenox Hill West ↔ Upper East Side North,141,236,13844,8.6,8.0,17873,9.7,7.4,-11.0,8.5
+Lincoln Square East ↔ Upper East Side South,142,237,11895,10.9,7.6,17943,10.9,7.9,-0.4,-3.7
+Lenox Hill West ↔ Upper East Side South,141,237,12338,6.8,6.9,17441,7.6,6.3,-11.0,9.6
+Upper East Side North ↔ Upper West Side South,236,239,11175,10.1,9.1,16614,10.0,9.4,0.7,-2.4

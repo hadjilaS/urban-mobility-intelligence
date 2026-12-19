@@ -1,0 +1,7 @@
+payment_type,paiement,trajets,montant_moyen_$,montant_median_$,distance_moy_miles,pourboire_moyen_$,pct_avec_pourboire,taux_pourboire_%,part_%
+1,Carte bancaire,6849680,30.59,22.74,3.3,4.41,91.1,22.1,62.42
+0,Flex Fare,3129754,35.06,31.58,4.49,0.31,6.2,1.1,28.52
+2,Espèces,940751,26.96,18.95,3.68,0.0,0.0,0.0,8.57
+4,Litige,33936,29.68,18.65,3.97,0.0,0.0,0.0,0.31
+3,Gratuit,18608,24.79,16.85,2.97,0.0,0.0,0.0,0.17
+5,Inconnu,2,63.31,12.95,2.95,12.13,100.0,25.6,0.0

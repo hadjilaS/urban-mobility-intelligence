@@ -1,0 +1,4 @@
+Analyse,Fonction(s) utilisée(s),Résultat principal
+Classement par groupe,"row_number, rank, dense_rank ; sum over partition",Upper East Side South : 1re destination Upper East Side North (14.2 % des départs)
+Variation entre périodes,"lag, lead (partition type de jour, ordre heure)",Semaine : plus forte hausse à 6 h (+109.3 % vs heure précédente)
+Cumul ou moyenne mobile,"avg sur rowsBetween(-6, 0) ; sum cumulée par mois ; lag(7)","Moyenne mobile 7 j entre 92,835 et 135,959 trajets/jour"

@@ -1,0 +1,7 @@
+filtre,trajets,part_%,distance_moy_miles,duree_moy_min,vitesse_moy_mph,montant_moy_$
+F1 nuits du week-end,1077012,9.82,3.96,17.4,12.6,31.42
+F2 aéroports,938273,8.55,12.95,39.3,21.9,78.52
+F3 congestion en heure de pointe,48356,0.44,1.63,37.3,2.8,45.47
+F4 week-end de Labor Day,295582,2.69,4.41,17.1,13.8,32.44
+F5 pourboires généreux,2535301,23.11,3.02,17.6,9.6,31.64
+Référence : tous les trajets,10972731,100.0,3.67,18.4,10.9,31.54

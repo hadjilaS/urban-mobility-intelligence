@@ -1,0 +1,9 @@
+Paramètre,Valeur
+Machine,Windows 10 (AMD64)
+Cœurs logiques,4
+RAM (Go),15.8
+Java,17.0.21
+Python,3.11.9
+Spark,3.5.10
+spark.driver.memory,4g
+Volume traité (lignes),"10,972,731"

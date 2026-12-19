@@ -1,0 +1,11 @@
+type_jour,tranche_horaire,trajets,duree_moy_min,duree_mediane_min,distance_moy_miles,vitesse_moy_mph,montant_moyen_$,trajets_par_heure
+Semaine,1 Nuit (0-6h),628423,16.7,14.6,5.27,17.0,33.72,1381.0
+Semaine,2 Pointe matin (7-9h),1003522,18.3,14.9,3.46,10.4,30.45,5146.0
+Semaine,3 Journée (10-15h),2277066,20.4,16.4,3.33,8.7,31.66,5839.0
+Semaine,4 Pointe soir (16-19h),1832079,18.6,14.4,3.03,8.7,31.95,7046.0
+Semaine,5 Soirée (20-23h),1848886,17.4,15.2,3.88,12.0,32.0,7111.0
+Week-end,1 Nuit (0-6h),695218,16.4,15.0,4.28,14.2,31.2,3678.0
+Week-end,2 Pointe matin (7-9h),218922,15.0,12.8,4.36,15.5,29.65,2703.0
+Week-end,3 Journée (10-15h),981545,17.8,14.7,3.61,11.0,30.05,6059.0
+Week-end,4 Pointe soir (16-19h),797795,19.2,16.1,3.65,10.2,30.89,7387.0
+Week-end,5 Soirée (20-23h),689275,18.5,16.4,4.1,12.1,32.28,6382.0
