@@ -369,12 +369,3 @@ Sur le plan technique, les choix de stockage et d'exécution comptent davantage 
 
 **Piste d'amélioration :** dédoublonner les 369 274 paires sur la clé métier, ajouter une règle sur le prix par mile pour écarter les montants aberrants, puis étendre l'analyse à une année complète et aux données des VTC (Uber, Lyft).
 
-## 15. Checklist avant remise
-
-- [x] Le notebook s'exécute de haut en bas.
-- [x] Les neuf tâches sont traitées.
-- [x] Les résultats du rapport correspondent au notebook.
-- [x] Les graphiques et captures sont dans `output/`.
-- [x] Les données brutes ne sont pas dans Git.
-- [ ] Les commits et Pull Requests montrent les contributions.
-- [ ] Chaque membre sait expliquer le pipeline.
